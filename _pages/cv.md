@@ -1,114 +1,48 @@
 ---
 layout: archive
+title: "Curriculum vitae"
 permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+[Download CV (PDF)]({{ "/files/CV_LixianSu.pdf" | relative_url }})
 
-My [Curriculum Vitae](http://LixianSu.github.io/files/CV_LixianSu.pdf)
-======
+## Education
 
-Education
-======
-* M.Sc. in Applied GIS, National University of Singapore, Singapore, Singapore, 2022
-* B.S. in Geographic Information Science, South China Normal University, Guangzhou, China, 2020
+- PhD in Geography and Resource Management, The Chinese University of Hong Kong. August 2023 to July 2027 (expected). Supervisors: Mei-Po Kwan and Zihan Kan.
+- MSc in Applied GIS, National University of Singapore. August 2021 to August 2022. Supervisor: Wei Luo.
+- BSc in Geographic Information Science, South China Normal University. September 2016 to June 2020. Supervisor: Yingchun Fu.
 
-Research Interests
-======
-* Environmental Health (e.g. The impact of environment on individuals' health)
-* Spatial Modeling Analysis (e.g. Spatial-Temporal Scan)
-* Mobile Sensing (e.g. Wearable Sensors based research)
-* Geospatial Big Data and GeoAI (e.g. City perception with street view segmentation)
+## Work experience
 
-<div style="display: none">
-Research Highlights
-======
-* Development of [spectral transformation](https://doi.org/10.1029/2019WR026962) and its [application](https://doi.org/10.1016/j.jhydrol.2021.126816) in hydro-climatology
-* An [open-source tool](https://cran.r-project.org/web/packages/WASP/index.html) for improved system modelling: [Wavelet System Prediction (WASP)](https://doi.org/10.1016/j.envsoft.2020.104907)
-* Quantification of future changes in drought and [agricultural production](https://doi.org/10.1007/s00704-018-2617-z) under global warming
-* [Postprocessing techniques](https://doi.org/10.1029/2021GL092953) for correcting climate model simulations in the [time-frequency domain](https://doi.org/10.1029/2022GL100550)
-* Development of [index-based drought insurance](https://doi.org/10.1108/AFR-02-2020-0020) for disaster risk transfer
-</div>
+- Research Assistant, Department of Geography, National University of Singapore (September 2022 to May 2023). Analysed disease transmission data and used container shipping records to study the effects of the pandemic and the trade war on international trade.
+- Social Work Department, Yuexiu District Committee of the Communist Youth League, Guangzhou (January to May 2021). Organised events, produced 30 articles and three videos, and developed a mini-program mapping local historical sites.
+- GIS Engineering Intern, Guangzhou Bangcheng Information Technology (June to November 2019). Built Python data collection and cleaning tools, classified satellite imagery in ENVI and prepared spatial analyses for planning projects in Dongguan.
 
-Work experience
-======
-* Research Assistant (2022.10-2023.06)
-  * Geography Department, Faculty of Art and Social Science, NUS, Singapore
-  * Duties included: 
-	+ Geographic data processing and Python-based data handling
-    + Generating Phylogenetic Tree for type A influenza (H1N1/H3N2), type B influenza (Yamagata/Vitoria), Dengue, etc.
-    + Virus sequence processing and Phylogeographic Analysis
-    + Event-study analysis based on trading data
-  * Supervisors: Prof. [Wei Luo](https://ap5.fas.nus.edu.sg/fass/geowl/)
+## Research projects
 
-<div style="display: none">
-* Nov. 2015 - Feb. 2018: Research Assistant/Engineer
-  * Tropical Marine Science Institute, National University of Singapore, Singapore
-  * Duties included: 
-    + Lead the Crop Modelling on Prediction of Rice Yield with DSSAT in Vietnam - Climate Change and Food Security Studies.
-	+ Involve in the Development of Index-based Drought Insurance for Sovereign Disaster Risk Transfer, World Bank Project. 
-	+ Involve in the Study on Impact of Climate Change on Inland and Coastal Flooding in Singapore, Public Utilities Board Project.
-	+ Involve in the Effectiveness of ABC Waters Design Features (Sponge Cities) for Runoff Quantity Control in Singapore, Public Utilities Board Project.
-  * Supervisor: Prof. [Shie-Yui Liong](https://scholar.google.com.au/citations?user=PvpaEVUAAAAJ&hl=en)
+- Hong Kong Research Grants Council: contributed to the GLAN Collaborative Research Fund project (2022–2025) and the NEAP General Research Fund project (2024–present).
+- Provincial Undergraduate Innovation and Entrepreneurship Project (2018–2020).
 
-* Mar. 2015 - Sep. 2015: Intern
-  * Ingenieurgesellschaft Prof. Dr. Sieker mbH, Berlin, Germany
-  * Duties included:
-    + Lead the Development of the Time-Area Function Model Based on QGIS Environment for Stormwater Management.
-    + Involve in a Project in Saudi Arabia on Flood Modelling and Mitigation of Hafar Al-Batin City.   
-  * Supervisor: Prof. [Frank Molkenthin](https://www.b-tu.de/fg-hydrologie/team/mitarbeiter/apl-prof-frank-molkenthin) and Prof. [Heiko Sieker](https://www.sieker.de/aktuelles/news/heiko-sieker-honorarprofessor-an-der-tu-berlin-143.html?no_cache=1)
+## Teaching at CUHK
 
-Publications
-======
-  <ul>{% for post in site.publications %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
- 
-Talks
-======
-  <ul>{% for post in site.talks %}
-    {% include archive-single-talk-cv.html %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-</div>
+- GRMD2102 — Fundamental Statistics for Geographers (September–December 2023 and 2024). Taught practical sessions in SPSS, Excel and R, designed and marked assignments, and graded exams.
+- GRMD4502 — Urban Big Data Analysis and Application (January–May 2024). Taught spatial statistics with ArcGIS Pro and R and assessed group presentations.
+- GRMD4302 — Urban Planning Workshop (January–May 2025 and 2026). Taught spatial analysis and modelling with ArcGIS Pro and SketchUp, designed and marked assignments, and led field visits.
 
-Languages
-======
-Mandarin(Native), Cantonese(Native), English(Fluent), Korean(Basic)
+## Honours
 
-Skills & Expertise 
-======
-* National Computer Rank Examination-Level 2 (Python) 
-* College Computer Test-Level 2 (Access database)
-* Programming Skills: R, C/C++, JavaScript, and Python in both Linux and Windows systems.
-* Rich experience in modeling and GIS.
+- Second place, Student Paper Competition, GeoSus 2026, Hong Kong (November 2026).
+- Excellent Paper Award, 3rd Workshop of Asian Young Geographers, Singapore (2023).
+- Third prize, Chengyuan Cup Planning Decision Support Model Design Competition (2019).
+- South China Normal University: second prize in surveying (2018), merit award in surveying and third prize in GIS skills (2017), and third-class university scholarship (2016–2017).
 
-<div style="display: none">
-Service and leadership
-======
-* Contribute to First Order Draft of IPCC 6th Assessment Report (FOD-WGII-AR6) as a group reviewer
-* Contribute to Second Order Draft of IPCC 6th Assessment Report (SOD-WGI-AR6) as a group reviewer
-* Topic Coordinator for a [Special Issue of Frontiers in Marine Science](https://www.frontiersin.org/research-topics/46827/toxicological-endpoints-and-bioavailability-of-emerging-contaminants-and-their-impacts-on-marine-nut)
-* Reviewer Editor: 
-  + Frontiers in Water (Sections: Water and Climate; Water and Hydrocomplexity)
-* Reviewer for Scholarly Journals: 
-  + Journal of Hydrology
-  + Frontiers in Water
-  + International Journal of River Basin Management 
-  + Water; Sustainability; International Journal of Environmental Research and Public Health
+## Skills and languages
 
-Membership
-======
-* American Geosciences Union (AGU)
-* Asia Oceania Geosciences Society (AOGS)
-* International Commission of Statistical Hydrology (ICSH-IAHS)
-* Modeling and Simulation Society of Australia and New Zealand (MSSANZ)
-</div>
+- Python, R and JavaScript. Methods include XGBoost, SHAP and K-means clustering.
+- Remote sensing, LiDAR, street-view imagery and GPS trajectories. Software includes QGIS, ArcGIS Pro, SPSS, ENVI and SketchUp.
+- Native Mandarin and Cantonese. Professional English proficiency (TOEFL 91, IELTS 6.5, CET-6).
+
+[Publications]({{ "/publications/" | relative_url }})
