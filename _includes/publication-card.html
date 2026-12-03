@@ -1,0 +1,18 @@
+{% assign publication = include.paper %}
+{% assign publication_year = publication.date | date: '%Y' %}
+{% assign publication_year = publication.publication_year | default: publication_year %}
+{% assign title_level = 'h3' %}
+{% if include.show_citation %}{% assign title_level = 'h2' %}{% endif %}
+<article class="publication-card">
+  <p class="publication-card__venue"><span>{{ publication.venue | escape }}</span><span>{{ publication_year }}</span></p>
+  <{{ title_level }} class="publication-card__title"><a href="{{ publication.url | relative_url }}">{{ publication.title | escape }}</a></{{ title_level }}>
+  {% if publication.paperurl %}
+    <a class="publication-card__doi" href="{{ publication.paperurl }}" aria-label="DOI for {{ publication.title | escape }}">DOI <span aria-hidden="true">↗</span></a>
+  {% endif %}
+  {% if include.show_citation and publication.citation %}
+    <details>
+      <summary>Citation</summary>
+      <p>{{ publication.citation | escape }}</p>
+    </details>
+  {% endif %}
+</article>

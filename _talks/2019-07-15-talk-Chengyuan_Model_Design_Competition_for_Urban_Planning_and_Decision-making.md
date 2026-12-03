@@ -2,7 +2,9 @@
 title: "Study on the benefit assessment and optimal layout strategy of urban regenerated green space"
 collection: talks
 type: "Talk"
-permalink: /talks/2019-07-15-talk-Chengyuan_Model_Design_Competition_for_Urban_Planning_and_Decision-making
+permalink: /talks/2019-07-15-talk-Chengyuan_Model_Design_Competition_for_Urban_Planning_and_Decision-making/
+redirect_from:
+  - /talks/2019-07-15-talk-Chengyuan_Model_Design_Competition_for_Urban_Planning_and_Decision-making.html
 venue: "Beijing"
 date: 2019-07-15
 location: "Beijing, China"

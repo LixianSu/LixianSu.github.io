@@ -1,5 +1,6 @@
 ---
 title: "Developing a Context Sensitive Framework for Evaluating Urban Greenspace Indicators Across Diverse Geographic Settings"
+featured: true
 collection: "publications"
 permalink: "/publications/envres-2026/"
 publication_year: 2026

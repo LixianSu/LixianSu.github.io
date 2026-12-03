@@ -3,9 +3,14 @@ layout: archive
 title: "Software"
 permalink: /software/
 author_profile: true
+sitemap: false
 ---
 
 {% include base_path %}
+
+{% unless site.software.size > 0 %}
+  <p>No software releases are listed.</p>
+{% endunless %}
 
 {% for post in site.software %}
   {% include archive-single.html %}

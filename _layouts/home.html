@@ -1,0 +1,50 @@
+---
+layout: default
+---
+<main id="main" class="site-home">
+  <section class="home-hero" aria-labelledby="home-title">
+    <div class="home-hero__content">
+      <p class="home-hero__affiliation">PhD student · The Chinese University of Hong Kong</p>
+      <h1 id="home-title">{{ page.title | escape }}</h1>
+      <p class="home-hero__lead">{{ page.lead | escape }}</p>
+      <p>{{ page.summary | escape }}</p>
+      <div class="site-actions">
+        <a class="site-button site-button--primary" href="{{ '/publications/' | relative_url }}">Explore publications <span aria-hidden="true">→</span></a>
+        <a class="site-button" href="{{ '/cv/' | relative_url }}">View CV</a>
+      </div>
+    </div>
+    <figure class="home-hero__image">
+      <img src="{{ '/images/urban-greenspace.webp' | relative_url }}" alt="" width="900" height="1125" fetchpriority="high">
+      <figcaption>Illustrative aerial view</figcaption>
+    </figure>
+  </section>
+
+  <div class="home-contact">
+    <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="" width="46" height="46">
+    <ul aria-label="Contact and profiles">
+      {% if site.author.googlescholar %}<li><a href="{{ site.author.googlescholar }}">Google Scholar <span aria-hidden="true">↗</span></a></li>{% endif %}
+      {% if site.author.github %}<li><a href="https://github.com/{{ site.author.github }}">GitHub <span aria-hidden="true">↗</span></a></li>{% endif %}
+      {% if site.author.email %}<li><a href="mailto:{{ site.author.email }}">Email</a></li>{% endif %}
+    </ul>
+  </div>
+
+  {% assign featured = site.publications | where: 'featured', true | sort: 'path' | reverse %}
+  {% if featured.size > 0 %}
+    <section class="home-section" aria-labelledby="featured-publications">
+      <div class="section-heading">
+        <h2 id="featured-publications">Selected publications</h2>
+        <a href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="publication-list publication-list--featured">
+        {% for paper in featured %}
+          {% include publication-card.html paper=paper %}
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
+
+  <section class="home-section home-research" aria-labelledby="research-heading">
+    <h2 id="research-heading">About my research</h2>
+    <div>{{ content }}</div>
+  </section>
+</main>

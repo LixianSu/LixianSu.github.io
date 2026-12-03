@@ -7,7 +7,7 @@ redirect_from:
   - /resume
 ---
 
-[Download CV (PDF)]({{ "/files/CV_LixianSu.pdf" | relative_url }})
+<a class="site-button site-button--primary" href="{{ '/files/CV_LixianSu.pdf' | relative_url }}">Download CV (PDF) <span aria-hidden="true">↓</span></a>
 
 ## Education
 
